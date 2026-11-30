@@ -202,6 +202,13 @@
   .pc[hidden] { display: none; }
   .about-stats { margin-top: 24px; }
   @media (max-width: 700px) { .solo-hero .intro { font-size: 15px; } .solo-hero .menu, .solo-hero .p1 { display: none; } .bar nav a:not([href='#work']):not([href='#contact']) { display: none; } .work { padding-top: 18px; } .pgrid { grid-template-columns: 1fr 1fr; gap: 10px; } .pc span { padding: 8px 10px 10px; } .pc strong { font-size: 14px; } .pc em { font-size: 12px; } }
+  .mo { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 18px; margin-top: 28px; align-items: start; }
+  .mo figure { background: var(--panel); border: 2px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .mo video { width: 100%; display: block; aspect-ratio: 16/9; background: #0E0C1C; }
+  .mo .tall video { aspect-ratio: 9/16; }
+  .mo figcaption { padding: 10px 14px 12px; font-size: 14px; color: var(--muted); }
+  .mo figcaption strong { display: block; color: var(--text); font-size: 16px; }
+  @media (max-width: 700px) { .mo { grid-template-columns: 1fr; } .mo .tall { max-width: 320px; } }
   .mk-title { font-family: var(--display); font-weight: 400; font-size: 24px; color: var(--xp); margin-top: 56px; }
   .mk-title + p { color: var(--muted); max-width: 70ch; margin-top: 6px; }
   @media (max-width: 860px) { .mk { grid-template-columns: 1fr 1fr; } .mk .board { grid-column: 1 / -1; } }
@@ -253,6 +260,7 @@
     <a href="#work">Projects</a>
     <a href="#levels">Levels</a>
     <a href="#marketing">Marketing</a>
+    <a href="#motion">Motion</a>
     <a href="#art">3D Art</a>
     <a href="#achievements">Achievements</a>
     <a href="#about">About</a>
@@ -284,6 +292,7 @@
           <button aria-pressed="true" data-f="all">All</button>
           <button aria-pressed="false" data-f="games">Games</button>
           <button aria-pressed="false" data-f="ads">Ads &amp; marketing</button>
+          <button aria-pressed="false" data-f="motion">Motion</button>
           <button aria-pressed="false" data-f="art">3D art</button>
         </div>
       </div>
@@ -292,11 +301,19 @@
         <a class="pc" data-cat="ads" href="#m-play"><img src="assets/playable/thumb.jpg" alt="" loading="eager"><span><strong>Gulp &amp; Sort playable ad</strong><em>HTML5 playable, try it here</em></span></a>
         <a class="pc" data-cat="ads" href="#m-kit"><img src="assets/gulpsort/banner-wide.jpg" alt="" loading="eager"><span><strong>Gulp &amp; Sort marketing kit</strong><em>Video ads, icons, store pages</em></span></a>
         <a class="pc" data-cat="ads" href="#m-blob"><img src="assets/blobrun/keyart.jpg" alt="" loading="eager"><span><strong>Blob Run</strong><em>Hypercasual concept: ad, UI, skins</em></span></a>
+        <a class="pc" data-cat="motion" href="#v-mola"><img src="assets/motion/mola_card.jpg" alt="" loading="eager"><span><strong>Mola Coffee</strong><em>Motion graphics ad, After Effects</em></span></a>
+        <a class="pc" data-cat="motion" href="#v-damla"><img src="assets/motion/damla_card.jpg" alt="" loading="eager"><span><strong>Damla Su</strong><em>Vertical promo ad, After Effects</em></span></a>
         <a class="pc" data-cat="games" href="#g-cosmic"><img src="https://img.itch.zone/aW1hZ2UvMjg4MTE2OS8xNzIzNDc1OS5wbmc=/original/8na29E.png" alt="" loading="eager"><span><strong>Cosmic Descent</strong><em>Horror, Unreal Engine 5</em></span></a>
         <a class="pc" data-cat="games" href="#g-fall"><img src="https://img.itch.zone/aW1hZ2UvNDU2MTM0Mi8yNzE4NTU3Ny5wbmc=/original/NNkXxi.png" alt="" loading="eager"><span><strong>Fall Survivor</strong><em>Roguelike, Unreal Engine 5</em></span></a>
-        <a class="pc" data-cat="games" href="#g-slaughter"><img src="https://img.itch.zone/aW1hZ2UvNDI4MjUxMi8yNTUzNTgwOS5wbmc=/original/D%2FzoTk.png" alt="" loading="eager"><span><strong>Slaughterhouse</strong><em>Horror, Global Game Jam</em></span></a>
-        <a class="pc" data-cat="art" href="https://www.artstation.com/artwork/1LbKEo" target="_blank" rel="noopener"><img src="https://cdna.artstation.com/p/assets/images/images/104/326/010/medium/burak-psx-brutalist-sokak-render-1280x960.jpg?1795570275" alt="" loading="eager"><span><strong>PSX Brutalist Street</strong><em>3D environment</em></span></a>
-        <a class="pc" data-cat="art" href="https://www.artstation.com/artwork/q00Ng2" target="_blank" rel="noopener"><img src="https://cdna.artstation.com/p/assets/images/images/103/350/534/medium/burak-02-big-jump.jpg?1792429449" alt="" loading="eager"><span><strong>Pip, Pocket Robot</strong><em>3D character</em></span></a>
+        <a class="pc" data-cat="games" href="#g-slaughter"><img src="https://img.itch.zone/aW1hZ2UvNDI4MjUxMi8yNTUzNTgwOS5wbmc=/original/D%2FzoTk.png" alt="" loading="lazy"><span><strong>Slaughterhouse</strong><em>Horror, Global Game Jam</em></span></a>
+        <a class="pc" data-cat="art" href="https://www.artstation.com/artwork/1LbKEo" target="_blank" rel="noopener"><img src="https://cdna.artstation.com/p/assets/images/images/104/326/010/medium/burak-psx-brutalist-sokak-render-1280x960.jpg?1795570275" alt="" loading="lazy"><span><strong>PSX Brutalist Street Corner</strong><em>Low-poly environment</em></span></a>
+        <a class="pc" data-cat="art" href="https://www.artstation.com/artwork/nd4aWK" target="_blank" rel="noopener"><img src="https://cdnb.artstation.com/p/assets/images/images/104/326/101/medium/burak-psx-liminal-lokanta-900x1200.jpg?1795570601" alt="" loading="lazy"><span><strong>PSX Liminal Diner</strong><em>Low-poly interior</em></span></a>
+        <a class="pc" data-cat="art" href="https://www.artstation.com/artwork/q00Ng2" target="_blank" rel="noopener"><img src="https://cdna.artstation.com/p/assets/images/images/103/350/534/medium/burak-02-big-jump.jpg?1792429449" alt="" loading="lazy"><span><strong>Pip, Pocket Robot</strong><em>Stylized character</em></span></a>
+        <a class="pc" data-cat="art" href="https://www.artstation.com/artwork/wOPLZ6" target="_blank" rel="noopener"><img src="https://cdnb.artstation.com/p/assets/images/images/104/326/177/medium/burak-vampire-beauty.jpg?1795570846" alt="" loading="lazy"><span><strong>Jack Skellington</strong><em>Character fan art</em></span></a>
+        <a class="pc" data-cat="games" href="https://walins.itch.io/cargorushexpress" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzE2ODQwMDM5LnBuZw==/315x250%23c/tD529g.png" alt="" loading="lazy"><span><strong>CargoRush: Express</strong><em>Cargo delivery sim, jam game</em></span></a>
+        <a class="pc" data-cat="games" href="https://walins.itch.io/aqua-quest" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzE2NjY0MjI4LnBuZw==/315x250%23c/WrR7Lf.png" alt="" loading="lazy"><span><strong>Aqua Quest</strong><em>Made in 3 hours, ScoreSpace Jam</em></span></a>
+        <a class="pc" data-cat="games" href="https://walins.itch.io/zombiewave" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzE2Mzk5NDM4LnBuZw==/315x250%23c/IxMG3s.png" alt="" loading="lazy"><span><strong>Zombie Wave: Lana's Fight</strong><em>Wave survival, jam game</em></span></a>
+        <a class="pc" data-cat="games" href="https://walins.itch.io/heros-quest" target="_blank" rel="noopener"><img src="https://img.itch.zone/aW1nLzE2MTMzNDExLnBuZw==/315x250%23c/ufO4Lj.png" alt="" loading="lazy"><span><strong>Hero's Quest</strong><em>Adventure, jam game</em></span></a>
       </div>
     </div>
   </section>
@@ -542,6 +559,19 @@
         <img class="sk" src="assets/blobrun/skin-ocean.png" alt="Ocean skin" loading="lazy">
         <img class="sk" src="assets/blobrun/skin-sunny.png" alt="Sunny skin" loading="lazy">
         <img class="bn" src="assets/blobrun/keyart.jpg" alt="Blob Run key art" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="motion">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Motion graphics</h2>
+        <p>Product ads animated in After Effects: typography, transitions, price cards and sound design.</p>
+      </div>
+      <div class="mo">
+        <figure id="v-mola"><video src="assets/motion/mola.mp4" poster="assets/motion/mola.jpg" controls playsinline preload="none"></video><figcaption><strong>Mola Coffee</strong>15-second 16:9 menu ad for a coffee shop.</figcaption></figure>
+        <figure id="v-damla" class="tall"><video src="assets/motion/damla.mp4" poster="assets/motion/damla.jpg" controls playsinline preload="none"></video><figcaption><strong>Damla Su</strong>15-second 9:16 promo for a water brand.</figcaption></figure>
       </div>
     </div>
   </section>
