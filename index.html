@@ -179,6 +179,10 @@
   .mk-strip .bn { width: 300px; border: 2px solid var(--line); }
   .mk-strip .ui { width: 150px; border: 2px solid var(--line); }
   .mk-strip .sk { width: 96px; height: 96px; }
+  .play { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 28px; margin-top: 24px; align-items: center; }
+  .play iframe { width: 100%; aspect-ratio: 9/16; border: 2px solid var(--line); border-radius: 22px; background: #2a1a12; }
+  .play ul { margin: 12px 0 0 18px; color: var(--muted); }
+  @media (max-width: 700px) { .play { grid-template-columns: 1fr; } .play iframe { max-width: 340px; } }
   .mk-title { font-family: var(--display); font-weight: 400; font-size: 24px; color: var(--xp); margin-top: 56px; }
   .mk-title + p { color: var(--muted); max-width: 70ch; margin-top: 6px; }
   @media (max-width: 860px) { .mk { grid-template-columns: 1fr 1fr; } .mk .board { grid-column: 1 / -1; } }
@@ -486,6 +490,17 @@
         <img class="st" src="assets/gulpsort/store-5.jpg" alt="Store screenshot: Clear the whole board" loading="lazy">
         <img class="bn" src="assets/gulpsort/banner-wide.jpg" alt="Wide ad banner" loading="lazy">
       </div>
+      <h3 class="mk-title">Gulp &amp; Sort: playable ad</h3>
+      <p>A working HTML5 playable ad, the format UA teams test next to video. Drag the hole and swallow only your colour.</p>
+      <div class="play">
+        <iframe src="assets/playable/gulpsort.html" title="Gulp and Sort playable ad" loading="lazy"></iframe>
+        <div>
+          <p>One self-contained HTML file of about 450 KB: sprites rendered from the game's 3D models in Blender, canvas gameplay, a tutorial hand, colour switching, a wrong-colour fail state, a 35-second timer and an end card with the store button.</p>
+          <ul><li>Drag control tuned for one thumb</li><li>Sound effects synthesised in code, no audio files</li><li>Runs in any mobile browser and ad network sandbox</li></ul>
+          <div class="btns"><a class="btn" href="assets/playable/gulpsort.html" target="_blank" rel="noopener">Play full screen</a></div>
+        </div>
+      </div>
+
       <h3 class="mk-title">Blob Run: hypercasual concept</h3>
       <p>An original runner concept: 3D jelly character with turnaround, expressions and skins, key art, 2D game UI and a vertical video ad.</p>
       <div class="mk">
