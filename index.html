@@ -209,6 +209,13 @@
   .mo figcaption { padding: 10px 14px 12px; font-size: 14px; color: var(--muted); }
   .mo figcaption strong { display: block; color: var(--text); font-size: 16px; }
   @media (max-width: 700px) { .mo { grid-template-columns: 1fr; } .mo .tall { max-width: 320px; } }
+  .pp { position: relative; width: 100%; aspect-ratio: 9/16; border: 2px solid var(--line); border-radius: 22px; background: #2a1a12 center/cover no-repeat; cursor: pointer; padding: 0; overflow: hidden; }
+  .pp::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 55%, rgba(10,8,20,.75)); }
+  .pp span { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); z-index: 1; background: #2fd36b; color: #fff; font-weight: 700; font-size: 18px; padding: 12px 26px; border-radius: 999px; box-shadow: 0 5px 0 #168a40; white-space: nowrap; }
+  .pp:hover span, .pp:focus-visible span { transform: translateX(-50%) scale(1.06); }
+  @media (max-width: 700px) { .pp { max-width: 340px; } }
+  .bk-key { max-width: 820px; }
+  .bk-board { max-width: 820px; }
   .mk-title { font-family: var(--display); font-weight: 400; font-size: 24px; color: var(--xp); margin-top: 56px; }
   .mk-title + p { color: var(--muted); max-width: 70ch; margin-top: 6px; }
   @media (max-width: 860px) { .mk { grid-template-columns: 1fr 1fr; } .mk .board { grid-column: 1 / -1; } }
@@ -529,7 +536,7 @@
       <h3 class="mk-title" id="m-play">Gulp &amp; Sort: playable ad</h3>
       <p>A working HTML5 playable ad, the format UA teams test next to video. Drag the hole and swallow only your colour.</p>
       <div class="play">
-        <iframe src="assets/playable/gulpsort.html" title="Gulp and Sort playable ad" loading="lazy"></iframe>
+        <button class="pp" type="button" data-src="assets/playable/gulpsort.html" data-title="Gulp and Sort playable ad" style="background-image:url(assets/playable/gulpsort_poster.jpg)"><span>&#9654; Tap to play</span></button>
         <div>
           <p>One self-contained HTML file of about 450 KB: sprites rendered from the game's 3D models in Blender, canvas gameplay, a tutorial hand, colour switching, a wrong-colour fail state, a 35-second timer and an end card with the store button.</p>
           <ul><li>Drag control tuned for one thumb</li><li>Sound effects synthesised in code, no audio files</li><li>Runs in any mobile browser and ad network sandbox</li></ul>
@@ -540,17 +547,17 @@
       <h3 class="mk-title" id="m-blobplay">Blob Run: playable ad</h3>
       <p>A crowd-runner playable for my Blob Run concept. Swipe to steer, pick the right maths gates, dodge the saw and beat the berry army.</p>
       <div class="play">
-        <iframe src="assets/playable/blobrun.html" title="Blob Run playable ad" loading="lazy"></iframe>
+        <button class="pp" type="button" data-src="assets/playable/blobrun.html" data-title="Blob Run playable ad" style="background-image:url(assets/playable/blobrun_poster.jpg)"><span>&#9654; Tap to play</span></button>
         <div>
-          <p>One HTML file of about 120 KB. The blob sprites come from my Blender renders; the road, gates, saw and crowd are drawn on canvas with a simple 3D projection.</p>
-          <ul><li>Good and bad gates, so the player's choice decides the win</li><li>Crowd vs crowd battle with separate win and fail end cards</li><li>Sound effects synthesised in code</li></ul>
+          <p>One HTML file of about 125 KB. The blob sprites come from my Blender renders; the road, gates, saws and crowds are drawn on canvas with a simple 3D projection. A full run takes about 25 seconds.</p>
+          <ul><li>Four gate pairs and two moving saws: the player's choices decide the win</li><li>Crowd vs crowd battle with separate win and fail end cards</li><li>Sound effects synthesised in code</li></ul>
           <div class="btns"><a class="btn" href="assets/playable/blobrun.html" target="_blank" rel="noopener">Play full screen</a></div>
         </div>
       </div>
 
       <h3 class="mk-title" id="m-bakery">Pocket Bakery: 2D game art set</h3>
       <p>Art for a merge-2 bakery game: an 8-step merge chain, a mascot, currencies, three UI screens, an app icon and store screenshots. All of it is vector, drawn as SVG.</p>
-      <img src="assets/bakery/keyart.jpg" alt="Pocket Bakery key art: Miso the baker cat with cakes and pastries" loading="lazy" style="width:100%;border-radius:12px;border:2px solid var(--line);margin-top:24px">
+      <img class="bk-key" src="assets/bakery/keyart.jpg" alt="Pocket Bakery key art: Miso the baker cat with cakes and pastries" loading="lazy" style="width:100%;border-radius:12px;border:2px solid var(--line);margin-top:24px">
       <div class="mk-strip">
         <img class="ui" src="assets/bakery/ui-board.jpg" alt="Merge board screen" loading="lazy">
         <img class="ui" src="assets/bakery/ui-new.jpg" alt="New item screen" loading="lazy">
@@ -560,7 +567,7 @@
         <img class="st" src="assets/bakery/store-2.jpg" alt="Store screenshot 2" loading="lazy">
         <img class="st" src="assets/bakery/store-3.jpg" alt="Store screenshot 3" loading="lazy">
       </div>
-      <a href="assets/bakery/board.jpg" target="_blank" rel="noopener"><img src="assets/bakery/board.jpg" alt="Pocket Bakery presentation board" loading="lazy" style="width:100%;border-radius:12px;border:2px solid var(--line);margin-top:18px"></a>
+      <a href="assets/bakery/board.jpg" target="_blank" rel="noopener"><img class="bk-board" src="assets/bakery/board.jpg" alt="Pocket Bakery presentation board" loading="lazy" style="width:100%;border-radius:12px;border:2px solid var(--line);margin-top:18px"></a>
 
       <h3 class="mk-title" id="m-blob">Blob Run: hypercasual concept</h3>
       <p>An original runner concept: 3D jelly character with turnaround, expressions and skins, key art, 2D game UI and a vertical video ad.</p>
@@ -760,6 +767,9 @@
 <script>
 (function(){var b=document.querySelectorAll('.filters button'),c=document.querySelectorAll('.pc');
 b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});var f=x.dataset.f;c.forEach(function(k){k.hidden=!(f==='all'||k.dataset.cat===f)})})})})();
+</script>
+<script>
+document.querySelectorAll('.pp').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.dataset.src;f.title=b.dataset.title;f.setAttribute('allow','autoplay');b.replaceWith(f);f.focus()})});
 </script>
 </body>
 </html>
