@@ -177,6 +177,10 @@
   .mk-strip .ic { width: 110px; height: 110px; }
   .mk-strip .st { width: 138px; height: auto; border: 2px solid var(--line); }
   .mk-strip .bn { width: 300px; border: 2px solid var(--line); }
+  .mk-strip .ui { width: 150px; border: 2px solid var(--line); }
+  .mk-strip .sk { width: 96px; height: 96px; }
+  .mk-title { font-family: var(--display); font-weight: 400; font-size: 24px; color: var(--xp); margin-top: 56px; }
+  .mk-title + p { color: var(--muted); max-width: 70ch; margin-top: 6px; }
   @media (max-width: 860px) { .mk { grid-template-columns: 1fr 1fr; } .mk .board { grid-column: 1 / -1; } }
 
   /* Achievements */
@@ -453,8 +457,10 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>Marketing art</h2>
-        <p>A full UA and store kit for my own mobile game Gulp &amp; Sort: video ads, app icon tests, store screenshots and banners. Built in Blender with the game's own assets, edited and finished by me.</p>
+        <p>UA ads, store assets, characters and UI for mobile games. Everything below was built in Blender and finished by me.</p>
       </div>
+      <h3 class="mk-title">Gulp &amp; Sort: marketing kit</h3>
+      <p>A full UA and store kit for my own mobile game: video ads, app icon tests, store screenshots and banners, made with the game's own assets.</p>
       <div class="mk">
         <figure>
           <video src="assets/gulpsort/ad-fail.mp4" poster="assets/gulpsort/ad-fail.jpg" controls muted loop playsinline preload="none"></video>
@@ -479,6 +485,31 @@
         <img class="st" src="assets/gulpsort/store-4.jpg" alt="Store screenshot: 50 handmade levels" loading="lazy">
         <img class="st" src="assets/gulpsort/store-5.jpg" alt="Store screenshot: Clear the whole board" loading="lazy">
         <img class="bn" src="assets/gulpsort/banner-wide.jpg" alt="Wide ad banner" loading="lazy">
+      </div>
+      <h3 class="mk-title">Blob Run: hypercasual concept</h3>
+      <p>An original runner concept: 3D jelly character with turnaround, expressions and skins, key art, 2D game UI and a vertical video ad.</p>
+      <div class="mk">
+        <figure>
+          <video src="assets/blobrun/ad.mp4" poster="assets/blobrun/ad.jpg" controls muted loop playsinline preload="none"></video>
+          <figcaption><strong>Gameplay ad</strong>8 s, 9:16. Army-growth hook, gates, end card.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/blobrun/ui-menu.jpg" alt="Blob Run main menu UI" loading="lazy">
+          <figcaption><strong>Game UI</strong>Main menu, level complete and skins shop.</figcaption>
+        </figure>
+        <figure class="board">
+          <img src="assets/blobrun/board.jpg" alt="Blob Run concept board: key art, character turnaround, skins, UI and ad frames" loading="lazy">
+          <figcaption><strong>Blob Run! concept board</strong>Key art, character sheet, 4 skins, UI screens and ad frames.</figcaption>
+        </figure>
+      </div>
+      <div class="mk-strip" aria-label="Blob Run UI screens and skins">
+        <img class="ui" src="assets/blobrun/ui-win.jpg" alt="Level complete screen" loading="lazy">
+        <img class="ui" src="assets/blobrun/ui-shop.jpg" alt="Skins shop screen" loading="lazy">
+        <img class="sk" src="assets/blobrun/skin-mint.png" alt="Mint skin" loading="lazy">
+        <img class="sk" src="assets/blobrun/skin-berry.png" alt="Berry skin" loading="lazy">
+        <img class="sk" src="assets/blobrun/skin-ocean.png" alt="Ocean skin" loading="lazy">
+        <img class="sk" src="assets/blobrun/skin-sunny.png" alt="Sunny skin" loading="lazy">
+        <img class="bn" src="assets/blobrun/keyart.jpg" alt="Blob Run key art" loading="lazy">
       </div>
     </div>
   </section>
