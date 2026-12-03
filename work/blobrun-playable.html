@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blob Run playable ad – Burak Kağan Yıldırım</title>
+<meta name="description" content="A crowd-runner playable for my Blob Run concept. Swipe to steer, pick the right maths gates, dodge the saws and beat the berry army.">
+<meta property="og:title" content="Blob Run playable ad – Burak Kağan Yıldırım">
+<meta property="og:description" content="A crowd-runner playable for my Blob Run concept. Swipe to steer, pick the right maths gates, dodge the saws and beat the berry army.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FFC94A'/%3E%3Cpath d='M11 8 L24 16 L11 24 Z' fill='%2317142B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css?v=3">
+</head>
+<body>
+<header class="wrap bar">
+  <a class="logo" href="../">BKY</a>
+  <nav aria-label="Main">
+    <a href="../#work">Work</a>
+    <a class="hide-s" href="../#about">About</a>
+    <a href="../#contact">Contact</a>
+    <a class="hide-s" href="../cv.pdf" target="_blank" rel="noopener">CV</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <a class="back" href="../#work">← All work</a>
+  <div class="ph">
+    <div>
+      <h1>BLOB RUN PLAYABLE AD</h1>
+      <p class="lead">A crowd-runner playable for my Blob Run concept. Swipe to steer, pick the right maths gates, dodge the saws and beat the berry army.</p>
+      <div class="meta"><span>HTML5, JavaScript</span><span>125 KB, one file</span><span>25-second run</span></div>
+      <div class="btns"><a class="btn go" href="../assets/playable/blobrun.html?v=2" target="_blank" rel="noopener">Play full screen</a></div>
+    </div>
+    <div class="did"><h3>What I did</h3><ul><li>Blob sprites come from my Blender renders. Road, gates, saws and crowds are drawn on canvas with a simple 3D projection.</li><li>Four gate pairs and two moving saws, so the player&#x27;s choices decide the win.</li><li>Crowd vs crowd battle with separate win and fail end cards.</li><li>Sound effects synthesised in code.</li></ul></div>
+  </div>
+  <div class="gal">
+    <div class="row c1"><button class="pp" type="button" data-src="../assets/playable/blobrun.html?v=2" data-title="Blob Run playable ad" style="background-image:url(../assets/playable/blobrun_poster.jpg)"><span>&#9654; Tap to play</span></button></div>
+  </div>
+  <div class="next">
+    <h2>More work</h2>
+    <div class="pgrid"><a class="pc" data-cat="ads" href="../work/blob-run.html"><img src="../assets/blobrun/keyart.jpg" alt="" loading="lazy"><span><strong>Blob Run</strong><em>Hypercasual concept: 3D character, UI, ad</em></span></a><a class="pc" data-cat="ads" href="../work/gulpsort-playable.html"><img src="../assets/playable/thumb.jpg" alt="" loading="lazy"><span><strong>Gulp &amp; Sort playable ad</strong><em>HTML5 playable, try it here</em></span></a></div>
+  </div>
+  <div class="btns" style="margin:28px 0 56px"><a class="btn" href="../#work">← All work</a><a class="btn go" href="../#contact">Contact</a></div>
+</main>
+<footer>
+  <div class="wrap"><span>© 2026 Burak Kağan Yıldırım</span><span><a href="https://www.artstation.com/burakkaganart" target="_blank" rel="noopener">ArtStation</a> · <a href="https://walins.itch.io" target="_blank" rel="noopener">itch.io</a> · <a href="https://www.linkedin.com/in/burak-ka%C4%9Fan-y%C4%B1ld%C4%B1r%C4%B1m-a82a97288/" target="_blank" rel="noopener">LinkedIn</a></span></div>
+</footer>
+
+<script>
+document.querySelectorAll('.pp').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.className='live';f.src=b.dataset.src;f.title=b.dataset.title;f.setAttribute('allow','autoplay');b.replaceWith(f);f.focus()})});
+</script>
+</body>
+</html>
